@@ -36,7 +36,7 @@ export default function Hero() {
           <h1 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight ${
             theme === 'dark' ? 'text-white' : 'text-[#2c2416]'
           }`}>
-            Jeet Lee Jeik Pasquel Bustillos
+            Jeik Pasquel Bustillos
           </h1>
           <h2 className={`text-2xl sm:text-3xl md:text-4xl font-bold ${
             theme === 'dark'
