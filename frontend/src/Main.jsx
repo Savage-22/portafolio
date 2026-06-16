@@ -4,6 +4,7 @@ import './index.css'
 import Rutas from './Routes.jsx'
 import { ThemeProvider } from './context/ThemeContext'
 import { NoExiste } from './ComponenteInventado';
+import { NoExiste2 } from './ComponenteInventado2';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
